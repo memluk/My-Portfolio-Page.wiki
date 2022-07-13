@@ -147,7 +147,7 @@
 
   <hr/>
 
-  <!-- Contact Form -->
+  <!-- Contact Form
   <section class="section" id="Contact">
     <h2>Contact me</h2>
     <table>
@@ -171,5 +171,6 @@
         </tr>
       </form>
     </table>
+-->
 </body>
 </html>

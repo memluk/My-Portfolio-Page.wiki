@@ -11,10 +11,7 @@
 </head>
 
 <body>
-  <nav>
-    <div class="logo"><a href="./"><img src="![Coder Logo](https://github.com/memluk/My-Portfolio-Page/blob/main/Coder_round.png)" width="50" height="50" alt="Coder"></a></div>
-  </nav>
-
+![Coder Logo](https://github.com/memluk/My-Portfolio-Page/blob/main/Coder_round.png)
   <header>
     <div class="flex-container-column">
       <div class="flex-child-column-top">

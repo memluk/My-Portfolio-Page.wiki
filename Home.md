@@ -12,16 +12,7 @@
 
 <body>
   <nav>
-    <div class="logo"><a href="./"><img src="Coder_round.png" width="50" height="50" alt="Coder"></a></div>
-    <ul class="main-menu">
-      <li><a href="Index.html">Home</a></li>
-      <li><a href="#Education">Education</a></li>
-      <li><a href="#About">About</a></li>
-      <li><a href="#Projects">Projects</a></li>
-      <li><a href="Main-Page-Files\Murat Yasar CV (EN-07.22).pdf" target="_blank">Curriculum Vitae (EN)</a></li>
-      <li><a href="Main-Page-Files\Murat Yasar - Lebenslauf  (07.2022).pdf" target="_blank">Lebenslauf (DE)</a></li>
-      <li><a href="#Contact">Contact</a></li>
-    </ul>
+    <div class="logo"><a href="./"><img src="![Coder Logo](https://github.com/memluk/My-Portfolio-Page/blob/main/Coder_round.png)" width="50" height="50" alt="Coder"></a></div>
   </nav>
 
   <header>

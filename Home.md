@@ -11,7 +11,7 @@
 </head>
 
 <body>
-![Coder Logo](https://github.com/memluk/My-Portfolio-Page/blob/main/Coder_round.png)
+<img src="https://github.com/memluk/My-Portfolio-Page/blob/main/Coder_round.png" />
   <header>
     <div class="flex-container-column">
       <div class="flex-child-column-top">

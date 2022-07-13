@@ -1,9 +1,7 @@
-<ul class="main-menu">
-   <li><a href="Index.html">Home</a></li>
-   <li><a href="#Education">Education</a></li>
-   <li><a href="#Languages-Hobbies">Languages & Hobbies</a></li>
-   <li><a href="#Projects">Projects</a></li>
-   <li><a href="Murat Yasar - Lebenslauf (07.22).pdf" target="_blank">Lebenslauf</a></li>
-   <li><a href="Murat Yasar - CV (07.22).pdf" target="_blank">Curriculum Vitae</a></li>
-   <li><a href="#Contact">Contact</a></li>
-</ul>
+[Home](https://github.com/memluk/My-Portfolio-Page/wiki)
+[Education](https://github.com/memluk/My-Portfolio-Page/wiki/Education)
+[Languages & Hobbies](https://github.com/memluk/My-Portfolio-Page/wiki/Languages-&-Hobbies)
+[My Static Web Projects (HTML & CSS)](https://github.com/memluk/My-Portfolio-Page/wiki/My-Static-Webpages-(HTML-&-CSS))
+[My Dynamic Web Projects (JavaScript - React)](https://github.com/memluk/My-Portfolio-Page/wiki/My-Dynamic-Web-Projects)
+[Lebenslauf (DE)](https://github.com/memluk/My-Portfolio-Page/wiki/Murat-Yasar---Lebenslauf-(07.22).pdf)
+[Curriculum Vitae (EN)](https://github.com/memluk/My-Portfolio-Page/wiki/Murat-Yasar---CV-(07.22).pdf)

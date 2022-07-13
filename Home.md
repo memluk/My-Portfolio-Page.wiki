@@ -11,13 +11,10 @@
 </head>
 
 <body>
-<img src="https://github.com/memluk/My-Portfolio-Page/blob/main/Coder_round.png" />
   <header>
     <div class="flex-container-column">
       <div class="flex-child-column-top">
-        <div id="main-photo-div"> 
-           <!-- <img id="my-photo" src="Murat YASAR (600x600).jpg" width="300" height="300" alt="Murat Yaşar"> -->
-        </div>
+        <div id="main-photo-div"><img src="https://github.com/memluk/My-Portfolio-Page/blob/main/Coder_round.png" /></div>
         <div id="Greetings"><h1>Hi, I'm Murat</h1></div>
       </div>
       <div class="flex-child-column-bottom">

@@ -20,7 +20,7 @@
       <div class="flex-child-column-bottom">
         <h2>I'm a Frontend Web Developer and I'm in love with coding.</h2>
         <p>My passion is software and web development. I create responsive and dynamic websites by using HTML, CSS and Javascript.<br>
-        I describe myself a highly dedicated, self-driven  person who sees challenges as the best opportunities for development.<br>
+        I describe myself as a highly dedicated, self-driven person who sees challenges as the best opportunities for development.<br>
         If you want to learn more about me, you can check my <a href="https://www.linkedin.com/in/murat-ya%C5%9Far-20b55021/">Linkedin</a> profile 
         or <a href="https://github.com/memluk">GitHub</a> account.<br>
       </div>

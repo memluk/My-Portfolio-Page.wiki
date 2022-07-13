@@ -2,6 +2,6 @@
 * [Education](https://github.com/memluk/My-Portfolio-Page/wiki/Education)
 * [Languages & Hobbies](https://github.com/memluk/My-Portfolio-Page/wiki/Languages-&-Hobbies)
 * [My Static Projects (HTML & CSS)](https://github.com/memluk/My-Portfolio-Page/wiki/My-Static-Webpages-(HTML-&-CSS))
-* [My Dynamic Projects (JavaScript - React)](https://github.com/memluk/My-Portfolio-Page/wiki/My-Dynamic-Web-Projects)
+* [My Dynamic Projects (JS & React)](https://github.com/memluk/My-Portfolio-Page/wiki/My-Dynamic-Web-Projects)
 * [Lebenslauf (DE)](https://github.com/memluk/My-Portfolio-Page/wiki/Murat-Yasar---Lebenslauf-(07.22).pdf)
 * [Curriculum Vitae (EN)](https://github.com/memluk/My-Portfolio-Page/wiki/Murat-Yasar---CV-(07.22).pdf)
